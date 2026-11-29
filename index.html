@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Jakub Surowiec — small tools &amp; templates for freelancers</title>
-<meta name="description" content="Invoice tool, printable planners and AI prompt packs for freelancers and small service businesses. Instant download, no subscriptions.">
+<meta name="description" content="Free invoice, quote and pricing tools plus printable planners and AI prompt packs for freelancers and small service businesses. Instant download, no subscriptions.">
 <meta property="og:title" content="Small tools &amp; templates for freelancers">
-<meta property="og:description" content="Invoice tool, printable planners and AI prompt packs. Instant download, no subscriptions.">
+<meta property="og:description" content="Free invoice, quote and rate tools, plus printable planners and AI prompt packs. Instant download, no subscriptions.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#0f172a">
 <style>
@@ -17,7 +17,6 @@
   a{color:var(--accent-ink)}
   .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
   .promo-bar{background:linear-gradient(90deg,#1d4ed8,#7c3aed);color:#fff;font-size:14px;text-align:center;padding:10px 16px}
-  .promo-bar b{font-weight:700}
   .promo-bar a{color:#fff;text-decoration:underline;text-underline-offset:3px}
   header.nav{padding:18px 0;border-bottom:1px solid var(--line);background:#fff}
   .nav-in{display:flex;align-items:center;justify-content:space-between;gap:16px}
@@ -26,7 +25,7 @@
   .nav-links{display:flex;gap:18px;font-size:14.5px}
   .nav-links a{color:var(--ink-soft);text-decoration:none}
   .nav-links a:hover{color:var(--accent-ink)}
-  .hero{padding:64px 0 40px;text-align:center}
+  .hero{padding:60px 0 34px;text-align:center}
   .eyebrow{display:inline-block;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink);background:#e8efff;border-radius:999px;padding:6px 12px;font-weight:700}
   h1{font-size:clamp(32px,5vw,52px);line-height:1.1;margin:18px 0 14px;letter-spacing:-.02em}
   h1 em{font-style:normal;color:var(--accent-ink)}
@@ -36,13 +35,15 @@
   .btn:hover{transform:translateY(-1px);box-shadow:0 8px 22px rgba(15,23,42,.12)}
   .btn-primary{background:var(--accent);color:#fff}
   .btn-ghost{background:#fff;color:var(--ink);border-color:var(--line)}
-  section{padding:44px 0}
+  section{padding:40px 0}
   h2{font-size:clamp(24px,3.2vw,34px);letter-spacing:-.015em;margin:0 0 8px}
-  .section-lead{color:var(--muted);margin:0 0 26px;max-width:70ch}
+  .section-lead{color:var(--muted);margin:0 0 24px;max-width:70ch}
   .grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
   .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;display:flex;flex-direction:column}
   .card.hot{border-color:#fcd9a0;box-shadow:0 10px 30px rgba(245,158,11,.12)}
+  .card.free{background:#f0f7ff;border-color:#bfdbfe}
   .tag{align-self:flex-start;font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:#fff7e6;color:#9a5b00;border-radius:999px;padding:5px 10px;margin-bottom:12px}
+  .card.free .tag{background:#dbeafe;color:#1e40af}
   .card h3{margin:0 0 6px;font-size:19px;letter-spacing:-.01em}
   .price{font-size:26px;font-weight:750;letter-spacing:-.01em}
   .price small{font-weight:500;color:var(--muted);font-size:13px}
@@ -57,15 +58,11 @@
   .strip-in{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));padding:26px 0}
   .strip h4{margin:0 0 4px;font-size:15px}
   .strip p{margin:0;color:var(--muted);font-size:14px}
-  .tool{background:var(--ink);color:#e2e8f0;border-radius:20px;padding:30px;display:grid;gap:18px;grid-template-columns:1.4fr 1fr;align-items:center}
-  .tool h3{color:#fff;margin:0 0 8px;font-size:22px}
-  .tool p{margin:0;color:#cbd5e1;font-size:14.8px}
-  .tool .btn-primary{background:#fff;color:var(--ink)}
   footer{padding:34px 0 46px;color:var(--muted);font-size:14px}
   .foot-in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
   .foot-links{display:flex;gap:16px;flex-wrap:wrap}
   .foot-links a{color:var(--ink-soft);text-decoration:none}
-  @media(max-width:760px){.tool{grid-template-columns:1fr}.nav-links{display:none}}
+  @media(max-width:760px){.nav-links{display:none}}
 </style>
 </head>
 <body>
@@ -76,8 +73,8 @@
   <div class="wrap nav-in">
     <a class="logo" href="/"><span class="mark">J</span>Jakub Surowiec</a>
     <nav class="nav-links">
+      <a href="#tools">Free tools</a>
       <a href="#products">Products</a>
-      <a href="#invoice">Invoice tool</a>
       <a href="https://github.com/jakubsurowiec312-commits">GitHub</a>
       <a href="https://payhip.com/HelooYiv">Store</a>
     </nav>
@@ -86,19 +83,77 @@
 
 <main>
   <div class="wrap hero">
-    <span class="eyebrow">Instant download &middot; no subscription</span>
+    <span class="eyebrow">Free tools first &middot; buy only what you need</span>
     <h1>Small tools that <em>save you hours</em>.</h1>
-    <p class="lead">Everything here solves one annoying, everyday problem: the invoice you keep postponing, the message you rewrite five times, the week that runs away from you. Buy once, keep forever.</p>
+    <p class="lead">Three free tools for the jobs that come up every week &mdash; an invoice, a quote, a price &mdash; and four cheap PDFs for the situations they cannot cover. No subscriptions, no accounts, nothing locked behind a login.</p>
     <div class="cta-row">
-      <a class="btn btn-primary" href="#products">See all products</a>
-      <a class="btn btn-ghost" href="https://plaininvoice-tp1plm-preview.freebuff.site/">Try the free invoice tool</a>
+      <a class="btn btn-primary" href="#tools">Try the free tools</a>
+      <a class="btn btn-ghost" href="#products">See the paid products</a>
     </div>
   </div>
 
+  <section id="tools">
+    <div class="wrap">
+      <h2>Free, and actually useful</h2>
+      <p class="section-lead">No sign-up, no trial, no watermark on the tool itself. Everything runs in your browser and your client data never leaves your device.</p>
+      <div class="grid">
+
+        <article class="card free">
+          <span class="tag">Free tool</span>
+          <h3>QuoteCraft</h3>
+          <div class="price">$0 <small>forever</small></div>
+          <p>Fill in a job once and get a professional quote, a follow-up, a payment reminder and a review request.</p>
+          <ul>
+            <li>4 messages from one form</li>
+            <li>Copy or print to PDF</li>
+            <li>Deposit and validity dates</li>
+          </ul>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://jakubsurowiec312-commits.github.io/quote-craft/">Open QuoteCraft</a>
+            <a class="tiny" href="https://github.com/jakubsurowiec312-commits/quote-craft">Source &rarr;</a>
+          </div>
+        </article>
+
+        <article class="card free">
+          <span class="tag">Free tool</span>
+          <h3>RateRight</h3>
+          <div class="price">$0 <small>forever</small></div>
+          <p>Turn a target income into the hourly rate, day rate and minimum job price you actually need.</p>
+          <ul>
+            <li>Counts billable hours only</li>
+            <li>Shows the gap to your current rate</li>
+            <li>No advice, just your numbers</li>
+          </ul>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://jakubsurowiec312-commits.github.io/rate-right/">Open RateRight</a>
+            <a class="tiny" href="https://github.com/jakubsurowiec312-commits/rate-right">Source &rarr;</a>
+          </div>
+        </article>
+
+        <article class="card free">
+          <span class="tag">Free tool</span>
+          <h3>PlainInvoice</h3>
+          <div class="price">$0 <small>free tier</small></div>
+          <p>Type, preview, download a clean PDF invoice. No account, and the data never leaves the browser.</p>
+          <ul>
+            <li>Invoice in about two minutes</li>
+            <li>No sign-up, no app</li>
+            <li>Pro (&euro;19 one-time) removes the footer</li>
+          </ul>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://plaininvoice-tp1plm-preview.freebuff.site/">Open PlainInvoice</a>
+            <a class="tiny" href="https://github.com/jakubsurowiec312-commits/plaininvoice">Source &rarr;</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
   <section id="products">
     <div class="wrap">
-      <h2>Four things worth paying for</h2>
-      <p class="section-lead">No bundles you did not ask for, no monthly plans. Each product is a PDF (or a web app) you can use ten minutes after checkout.</p>
+      <h2>When the free tool is not enough</h2>
+      <p class="section-lead">The paid files cover the hard conversations: &ldquo;too expensive&rdquo;, no-shows, refunds, price rises, late payments, and the week that runs away from you. Buy once, keep forever.</p>
       <div class="grid">
 
         <article class="card hot">
@@ -177,20 +232,6 @@
       <div><h4>Real support</h4><p>Something broken or unclear? Write to the store and get an answer.</p></div>
     </div>
   </div>
-
-  <section id="invoice">
-    <div class="wrap">
-      <div class="tool">
-        <div>
-          <h3>PlainInvoice &mdash; an invoice in two minutes</h3>
-          <p>Type, preview, download. No account, no sign-up, and your client data never leaves the browser. Free to use; a one-time &euro;19 Pro licence removes the footer line and unlocks the clean PDF.</p>
-        </div>
-        <div class="actions">
-          <a class="btn btn-primary" href="https://plaininvoice-tp1plm-preview.freebuff.site/">Open PlainInvoice</a>
-        </div>
-      </div>
-    </div>
-  </section>
 </main>
 
 <footer>
