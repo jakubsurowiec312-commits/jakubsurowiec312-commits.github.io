@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jakub Surowiec — small tools &amp; templates for freelancers</title>
+<meta name="description" content="Invoice tool, printable planners and AI prompt packs for freelancers and small service businesses. Instant download, no subscriptions.">
+<meta property="og:title" content="Small tools &amp; templates for freelancers">
+<meta property="og:description" content="Invoice tool, printable planners and AI prompt packs. Instant download, no subscriptions.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0f172a">
+<style>
+  :root{--ink:#0f172a;--ink-soft:#334155;--muted:#64748b;--line:#e2e8f0;--bg:#f8fafc;--card:#fff;--accent:#2563eb;--accent-ink:#1d4ed8;--warm:#f59e0b;--radius:16px}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased}
+  a{color:var(--accent-ink)}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  .promo-bar{background:linear-gradient(90deg,#1d4ed8,#7c3aed);color:#fff;font-size:14px;text-align:center;padding:10px 16px}
+  .promo-bar b{font-weight:700}
+  .promo-bar a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+  header.nav{padding:18px 0;border-bottom:1px solid var(--line);background:#fff}
+  .nav-in{display:flex;align-items:center;justify-content:space-between;gap:16px}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:700;text-decoration:none;color:var(--ink)}
+  .logo span.mark{display:grid;place-items:center;width:32px;height:32px;border-radius:9px;background:var(--ink);color:#fff;font-size:16px}
+  .nav-links{display:flex;gap:18px;font-size:14.5px}
+  .nav-links a{color:var(--ink-soft);text-decoration:none}
+  .nav-links a:hover{color:var(--accent-ink)}
+  .hero{padding:64px 0 40px;text-align:center}
+  .eyebrow{display:inline-block;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink);background:#e8efff;border-radius:999px;padding:6px 12px;font-weight:700}
+  h1{font-size:clamp(32px,5vw,52px);line-height:1.1;margin:18px 0 14px;letter-spacing:-.02em}
+  h1 em{font-style:normal;color:var(--accent-ink)}
+  .lead{max-width:62ch;margin:0 auto;color:var(--ink-soft);font-size:18px}
+  .cta-row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+  .btn{display:inline-block;padding:13px 22px;border-radius:11px;font-weight:650;text-decoration:none;border:1px solid transparent;transition:transform .12s ease,box-shadow .12s ease}
+  .btn:hover{transform:translateY(-1px);box-shadow:0 8px 22px rgba(15,23,42,.12)}
+  .btn-primary{background:var(--accent);color:#fff}
+  .btn-ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+  section{padding:44px 0}
+  h2{font-size:clamp(24px,3.2vw,34px);letter-spacing:-.015em;margin:0 0 8px}
+  .section-lead{color:var(--muted);margin:0 0 26px;max-width:70ch}
+  .grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;display:flex;flex-direction:column}
+  .card.hot{border-color:#fcd9a0;box-shadow:0 10px 30px rgba(245,158,11,.12)}
+  .tag{align-self:flex-start;font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:#fff7e6;color:#9a5b00;border-radius:999px;padding:5px 10px;margin-bottom:12px}
+  .card h3{margin:0 0 6px;font-size:19px;letter-spacing:-.01em}
+  .price{font-size:26px;font-weight:750;letter-spacing:-.01em}
+  .price small{font-weight:500;color:var(--muted);font-size:13px}
+  .card p{color:var(--ink-soft);font-size:14.6px;margin:10px 0 14px}
+  .card ul{margin:0 0 18px;padding-left:18px;color:var(--ink-soft);font-size:14.2px}
+  .card ul li{margin:3px 0}
+  .card .actions{margin-top:auto;display:flex;flex-direction:column;gap:8px}
+  .card .btn{text-align:center}
+  .tiny{font-size:13px;color:var(--muted);text-align:center;text-decoration:none}
+  .tiny:hover{color:var(--accent-ink)}
+  .strip{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .strip-in{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));padding:26px 0}
+  .strip h4{margin:0 0 4px;font-size:15px}
+  .strip p{margin:0;color:var(--muted);font-size:14px}
+  .tool{background:var(--ink);color:#e2e8f0;border-radius:20px;padding:30px;display:grid;gap:18px;grid-template-columns:1.4fr 1fr;align-items:center}
+  .tool h3{color:#fff;margin:0 0 8px;font-size:22px}
+  .tool p{margin:0;color:#cbd5e1;font-size:14.8px}
+  .tool .btn-primary{background:#fff;color:var(--ink)}
+  footer{padding:34px 0 46px;color:var(--muted);font-size:14px}
+  .foot-in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+  .foot-links{display:flex;gap:16px;flex-wrap:wrap}
+  .foot-links a{color:var(--ink-soft);text-decoration:none}
+  @media(max-width:760px){.tool{grid-template-columns:1fr}.nav-links{display:none}}
+</style>
+</head>
+<body>
+
+<div class="promo-bar">&#128293; <b>Bundle deal:</b> 15 message templates + 40 AI prompts &mdash; $35 &nbsp;·&nbsp; <a href="https://payhip.com/b/Lh8E5">Get the bundle</a></div>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="logo" href="/"><span class="mark">J</span>Jakub Surowiec</a>
+    <nav class="nav-links">
+      <a href="#products">Products</a>
+      <a href="#invoice">Invoice tool</a>
+      <a href="https://github.com/jakubsurowiec312-commits">GitHub</a>
+      <a href="https://payhip.com/HelooYiv">Store</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <span class="eyebrow">Instant download &middot; no subscription</span>
+    <h1>Small tools that <em>save you hours</em>.</h1>
+    <p class="lead">Everything here solves one annoying, everyday problem: the invoice you keep postponing, the message you rewrite five times, the week that runs away from you. Buy once, keep forever.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="#products">See all products</a>
+      <a class="btn btn-ghost" href="https://plaininvoice-tp1plm-preview.freebuff.site/">Try the free invoice tool</a>
+    </div>
+  </div>
+
+  <section id="products">
+    <div class="wrap">
+      <h2>Four things worth paying for</h2>
+      <p class="section-lead">No bundles you did not ask for, no monthly plans. Each product is a PDF (or a web app) you can use ten minutes after checkout.</p>
+      <div class="grid">
+
+        <article class="card hot">
+          <span class="tag">Best value</span>
+          <h3>Quick-Start Swipe File</h3>
+          <div class="price">$35 <small>one-time</small></div>
+          <p>15 real-world message examples &amp; fill-in templates, bundled with the full 40 AI Prompts pack.</p>
+          <ul>
+            <li>Copy, adapt, send the same day</li>
+            <li>Quotes, follow-ups, reviews, late payments</li>
+            <li>Works with ChatGPT, Claude, Gemini</li>
+          </ul>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://payhip.com/b/Lh8E5">Buy the bundle &mdash; $35</a>
+            <a class="tiny" href="https://github.com/jakubsurowiec312-commits/quick-start-swipe-file">What is inside &rarr;</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <span class="tag">On sale</span>
+          <h3>40 AI Prompts for Service Businesses</h3>
+          <div class="price">$12 <small>one-time</small></div>
+          <p>Stop rewriting the same emails. Copy a prompt, fill in the brackets, send a professional message in seconds.</p>
+          <ul>
+            <li>Quotes &amp; three-tier pricing</li>
+            <li>Reviews, reminders, deposits</li>
+            <li>30 days of post ideas</li>
+          </ul>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://payhip.com/b/KRhQz">Buy &mdash; $12</a>
+            <a class="tiny" href="https://github.com/jakubsurowiec312-commits/ai-prompts-small-service-businesses">What is inside &rarr;</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <span class="tag">On sale</span>
+          <h3>The Everyday Reset Kit</h3>
+          <div class="price">$9.99 <small>one-time</small></div>
+          <p>13 printable worksheets for money, time and the small stuff that keeps slipping: bills, meals, subscriptions.</p>
+          <ul>
+            <li>Budget, spending, bills, savings</li>
+            <li>Weekly &amp; daily planning, habits</li>
+            <li>Undated &mdash; start any day</li>
+          </ul>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://payhip.com/b/Uf6i4">Buy &mdash; $9.99</a>
+            <a class="tiny" href="https://github.com/jakubsurowiec312-commits/everyday-reset-kit">What is inside &rarr;</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <span class="tag">On sale</span>
+          <h3>The Architecture of Effectiveness</h3>
+          <div class="price">$22 <small>one-time</small></div>
+          <p>A 90-day system for people whose calendar is full while their biggest goal has not moved since summer.</p>
+          <ul>
+            <li>Energy audit &amp; milestone blueprint</li>
+            <li>Deep work protocol</li>
+            <li>Weekly navigation sheets</li>
+          </ul>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://payhip.com/b/iwvl2">Buy &mdash; $22</a>
+            <a class="tiny" href="https://github.com/jakubsurowiec312-commits/architecture-of-effectiveness">What is inside &rarr;</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="strip">
+    <div class="wrap strip-in">
+      <div><h4>Instant download</h4><p>Pay on Payhip, get the file (or the key) straight away.</p></div>
+      <div><h4>One price, no renewal</h4><p>No subscription, no card on file, no upgrade nags.</p></div>
+      <div><h4>Made for small businesses</h4><p>Trades, freelancers, one-person companies &mdash; not marketing departments.</p></div>
+      <div><h4>Real support</h4><p>Something broken or unclear? Write to the store and get an answer.</p></div>
+    </div>
+  </div>
+
+  <section id="invoice">
+    <div class="wrap">
+      <div class="tool">
+        <div>
+          <h3>PlainInvoice &mdash; an invoice in two minutes</h3>
+          <p>Type, preview, download. No account, no sign-up, and your client data never leaves the browser. Free to use; a one-time &euro;19 Pro licence removes the footer line and unlocks the clean PDF.</p>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://plaininvoice-tp1plm-preview.freebuff.site/">Open PlainInvoice</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot-in">
+    <div>&copy; 2026 Jakub Surowiec &middot; digital products for small businesses</div>
+    <div class="foot-links">
+      <a href="https://payhip.com/HelooYiv">Store</a>
+      <a href="https://payhip.com/HelooYiv/contact">Contact</a>
+      <a href="https://github.com/jakubsurowiec312-commits">GitHub</a>
+      <a href="https://instagram.com/sim390256">Instagram</a>
+      <a href="https://tiktok.com/@wariacikwariacik3">TikTok</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
