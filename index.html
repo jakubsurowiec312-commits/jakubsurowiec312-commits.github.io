@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Jakub Surowiec — templates &amp; tools for small service businesses</title>
-<meta name="description" content="Copy-and-send templates, AI prompts and printable planners for freelancers and small service businesses. One-time prices, instant download on Payhip, plus free browser tools.">
-<meta property="og:title" content="Jakub Surowiec — templates &amp; tools for small service businesses">
-<meta property="og:description" content="Copy-and-send templates, AI prompts and printable planners. One-time prices, instant download on Payhip, plus free browser tools.">
+<title>HelooYiv — templates &amp; tools for small service businesses</title>
+<meta name="description" content="Copy-and-send templates, AI prompts and printable planners for freelancers and small service businesses. 13 digital packs, one-time prices, instant download on Payhip, plus free browser tools.">
+<meta property="og:title" content="HelooYiv — templates &amp; tools for small service businesses">
+<meta property="og:description" content="Copy-and-send templates, AI prompts and printable planners. 13 digital packs, one-time prices, instant download on Payhip, plus free browser tools.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#f7f3ec">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23131722'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='40' font-weight='700' text-anchor='middle' fill='%23f6c453'%3EJ%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23131722'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='40' font-weight='700' text-anchor='middle' fill='%23f6c453'%3EH%3C/text%3E%3C/svg%3E">
 <style>
   :root{
     --paper:#f7f3ec;--paper-deep:#f0e9dc;--card:#fff;--ink:#131722;--ink-2:#3a4150;
@@ -103,6 +103,15 @@
   .cv-arch .cv-glyph{color:#f6c453;opacity:.2}
   .cv-plan{background:linear-gradient(135deg,#1f4037 0%,#2f6a58 62%,#bf6447 130%)}
   .cv-plan .cv-glyph{color:#f6c453;opacity:.2}
+  .cv-clear{background:linear-gradient(135deg,#0b3b36 0%,#0f766e 58%,#2dd4bf 130%)}
+  .cv-cartguard{background:linear-gradient(135deg,#1e293b 0%,#334155 55%,#b91c1c 140%)}
+  .cv-kosz{background:linear-gradient(135deg,#2e1065 0%,#5b21b6 60%,#a855f7 130%)}
+  .cv-angry{background:linear-gradient(135deg,#7f1d1d 0%,#b91c1c 55%,#f97316 130%)}
+  .cv-ghost{background:linear-gradient(135deg,#1f1d2b 0%,#3b3654 55%,#6d5f8f 130%)}
+  .cv-survey{background:linear-gradient(135deg,#0c4a6e 0%,#0369a1 58%,#38bdf8 130%)}
+  .cv-speed{background:linear-gradient(135deg,#451a03 0%,#b45309 58%,#f59e0b 130%)}
+  .cv-ship{background:linear-gradient(135deg,#0f2a43 0%,#155e75 58%,#0e7490 130%)}
+  .cv-copy{background:linear-gradient(135deg,#4a044e 0%,#a21caf 58%,#ec4899 130%)}
 
   /* ---------- products ---------- */
   .section{padding:70px 0}
@@ -112,8 +121,8 @@
   .section-lead{color:var(--ink-2);font-size:17px;margin:0;max-width:64ch}
 
   .featured{display:grid;grid-template-columns:1fr 1.08fr;background:#fff;border:1px solid var(--line);border-radius:26px;overflow:hidden;margin-bottom:22px;box-shadow:var(--shadow)}
-  .featured-art{background:linear-gradient(140deg,#e8f0ea,#efe6d6 70%,#f7dcc4);padding:32px;display:flex;align-items:center}
-  .featured-art .cover{width:100%;min-height:300px;box-shadow:0 26px 52px rgba(31,64,55,.28)}
+  .featured-art{background:linear-gradient(140deg,#ffedc9,#ffe0b0 55%,#ffd28a);padding:32px;display:flex;align-items:center}
+  .featured-art .cover{width:100%;min-height:300px;box-shadow:0 26px 52px rgba(120,60,10,.28)}
   .featured-art .cv-title{font-size:clamp(24px,2.6vw,34px)}
   .featured-body{padding:36px 38px;display:flex;flex-direction:column}
   .badge{display:inline-flex;align-items:center;gap:6px;align-self:flex-start;font-size:11px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;padding:5px 11px;border-radius:999px;background:#fff3e0;color:#8a4b00;border:1px solid #f3d49c}
@@ -131,6 +140,10 @@
   .link-arrow:hover{color:var(--blue-deep);text-decoration:underline;text-underline-offset:3px}
   .micro{display:flex;align-items:center;justify-content:center;gap:6px;font-size:12.5px;color:var(--muted);text-align:center}
   .micro .ic{width:13px;height:13px}
+
+  .group-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin:42px 0 18px}
+  .group-head h3{font-family:var(--display);font-weight:600;font-size:clamp(23px,2.4vw,30px);line-height:1.1;letter-spacing:-.01em;margin:0}
+  .group-count{font-size:11.5px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px 10px}
 
   .products-grid{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(285px,1fr))}
   .product{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:12px;display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease}
@@ -152,7 +165,6 @@
   .tool-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}
   .tool-icon{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;font-family:var(--display);font-weight:700;font-size:22px;line-height:1;background:#e8efff;color:var(--blue-deep)}
   .tool-icon.t2{background:#e6f6ef;color:#0f766e}
-  .tool-icon.t3{background:#fdeede;color:#b45309}
   .free-pill{font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#0f6b4f;background:#e6f6ef;border-radius:999px;padding:5px 10px}
   .tool h3{margin:0 0 6px;font-size:19.5px;letter-spacing:-.01em}
   .tool p{margin:0 0 18px;color:var(--ink-2);font-size:14.6px}
@@ -236,9 +248,9 @@
 
 <header class="nav">
   <div class="wrap nav-in">
-    <a class="brand" href="/" aria-label="Jakub Surowiec — home">
-      <span class="brand-mark" aria-hidden="true">J</span>
-      <span class="brand-text"><strong>Jakub Surowiec</strong><small>templates &amp; tools for small business</small></span>
+    <a class="brand" href="/" aria-label="HelooYiv — home">
+      <span class="brand-mark" aria-hidden="true">H</span>
+      <span class="brand-text"><strong>HelooYiv</strong><small>templates &amp; tools for small business</small></span>
     </a>
     <nav class="nav-links" aria-label="Main">
       <a href="#products">Products</a>
@@ -260,10 +272,10 @@
       <div class="hero-copy">
         <span class="eyebrow">Templates &amp; tools for small service businesses</span>
         <h1>Stop writing the same messages <em>from scratch</em>.</h1>
-        <p class="lead">Copy-and-send templates, AI prompts and printable planners for the awkward parts of running a small business &mdash; quotes, no-shows, late payments, price rises. Buy once on Payhip, download instantly. Three free tools are on this page too.</p>
+        <p class="lead">Copy-and-send templates, AI prompts and printable planners for the awkward parts of running a small business &mdash; quotes, no-shows, late payments, price rises. Buy once on Payhip, download instantly. Two free browser tools are on this page too.</p>
         <div class="cta-row">
           <a class="btn btn-buy" href="https://payhip.com/buy?link=xKvIy">Get The 90-Day Planner &mdash; $9</a>
-          <a class="btn btn-ghost" href="#products">See all four packs</a>
+          <a class="btn btn-ghost" href="#products">See all 13 packs</a>
         </div>
         <ul class="trust">
           <li><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Instant download</li>
@@ -299,8 +311,8 @@
     <div class="wrap">
       <div class="section-head">
         <span class="kicker">The shop</span>
-        <h2>Four packs. One-time price. Keep forever.</h2>
-        <p class="section-lead">Every pack is a PDF you download the moment Payhip confirms payment. No accounts, no renewals. Checkout, payment and delivery are handled by Payhip.</p>
+        <h2>Thirteen packs. One-time price. Keep forever.</h2>
+        <p class="section-lead">Every pack is a digital download you get the moment Payhip confirms payment. No accounts, no renewals. Checkout, payment and delivery are handled by Payhip.</p>
       </div>
 
       <!-- Featured product: The 90-Day Planner -->
@@ -332,54 +344,242 @@
         </div>
       </article>
 
-      <!-- Other packs -->
+      <!-- Group A: online store owners -->
+      <div class="group-head">
+        <h3>For online store owners</h3>
+        <span class="group-count">8 packs</span>
+      </div>
       <div class="products-grid">
 
         <article class="product">
-          <div class="cover cv-prompts" aria-hidden="true">
-            <span class="cv-kicker">Ready-to-use prompts</span>
-            <span class="cv-title">40 AI Prompts for Small Service Businesses</span>
-            <span class="cv-meta"><span class="cv-pill">PDF</span><span class="cv-pill">Any AI chat tool</span></span>
-            <span class="cv-glyph">40</span>
+          <div class="cover cv-cartguard" aria-hidden="true">
+            <span class="cv-kicker">30-point checkout audit</span>
+            <span class="cv-title">CartGuard</span>
+            <span class="cv-meta"><span class="cv-pill">30 checks</span><span class="cv-pill">PDF guide</span></span>
+            <span class="cv-glyph">30</span>
           </div>
           <div class="product-body">
-            <span class="badge">On sale</span>
-            <h3>40 AI Prompts for Service Businesses</h3>
-            <div class="price-row"><span class="price">$12</span><span class="price-note">one-time</span></div>
-            <p>Copy a prompt into ChatGPT, Claude or Gemini, fill in the brackets and get a professional message in seconds.</p>
+            <span class="badge">Checkout audit</span>
+            <h3>CartGuard &mdash; 30-Point Checkout Audit for Small Shops</h3>
+            <div class="price-row"><span class="price">$29.99</span><span class="price-note">one-time</span></div>
+            <p>A practical guide to checkout monitoring: find the hidden problems between the product page and the payment confirmation before they cost you sales.</p>
             <ul class="checks">
-              <li><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Quotes, three-tier pricing &amp; follow-ups</span></li>
-              <li><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Reviews, reminders, deposits, late payments</span></li>
-              <li><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>30 days of post ideas &amp; business admin</span></li>
+              <li><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Key areas of the customer journey to watch</span></li>
+              <li><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Common checkout problems and warning signs</span></li>
+              <li><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>A quick-start framework for your store</span></li>
             </ul>
             <div class="actions">
-              <a class="btn btn-buy" href="https://payhip.com/buy?link=KRhQz">Buy on Payhip &mdash; $12</a>
-              <a class="link-arrow" href="https://github.com/jakubsurowiec312-commits/ai-prompts-small-service-businesses">What is inside &rarr;</a>
+              <a class="btn btn-buy" href="https://payhip.com/buy?link=3FmhB">Buy on Payhip &mdash; $29.99</a>
+              <a class="link-arrow" href="https://payhip.com/b/3FmhB">See full details on Payhip &rarr;</a>
               <span class="micro">Instant download &middot; Secure checkout on Payhip</span>
             </div>
           </div>
         </article>
 
         <article class="product">
-          <div class="cover cv-reset" aria-hidden="true">
-            <span class="cv-kicker">Printable worksheets</span>
-            <span class="cv-title">The Everyday Reset Kit</span>
-            <span class="cv-meta"><span class="cv-pill">13 pages</span><span class="cv-pill">A4 / Letter</span></span>
-            <span class="cv-glyph">13</span>
+          <div class="cover cv-kosz" aria-hidden="true">
+            <span class="cv-kicker">Checkout &amp; funnel playbook</span>
+            <span class="cv-title">Kosztr&oacute;&#380;</span>
+            <span class="cv-meta"><span class="cv-pill">PDF playbook</span></span>
+            <span class="cv-glyph">K</span>
           </div>
           <div class="product-body">
-            <span class="badge">On sale</span>
-            <h3>The Everyday Reset Kit</h3>
-            <div class="price-row"><span class="price">$9.99</span><span class="price-note">one-time</span></div>
-            <p>13 printable worksheets for money, time and the small stuff that keeps slipping: bills, meals, subscriptions, routines.</p>
+            <span class="badge">Playbook</span>
+            <h3>Kosztr&oacute;&#380; &mdash; E-Commerce Checkout &amp; Funnel Monitoring Playbook</h3>
+            <div class="price-row"><span class="price">$22.99</span><span class="price-note">one-time</span></div>
+            <p>Stop losing sales at checkout. A playbook for finding, fixing and preventing the problems between the product page and the payment confirmation.</p>
             <ul class="checks">
-              <li><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Budget, spending, bills &amp; savings</span></li>
-              <li><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Weekly &amp; daily planning, habits, meals</span></li>
-              <li><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Undated &mdash; start any day, print only what you need</span></li>
+              <li><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Monitor the full customer journey</span></li>
+              <li><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Classify issues by severity and write clear incident reports</span></li>
+              <li><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Retest every fix and protect customer data</span></li>
             </ul>
             <div class="actions">
-              <a class="btn btn-buy" href="https://payhip.com/buy?link=Uf6i4">Buy on Payhip &mdash; $9.99</a>
-              <a class="link-arrow" href="https://github.com/jakubsurowiec312-commits/everyday-reset-kit">What is inside &rarr;</a>
+              <a class="btn btn-buy" href="https://payhip.com/buy?link=9Pxa0">Buy on Payhip &mdash; $22.99</a>
+              <a class="link-arrow" href="https://payhip.com/b/9Pxa0">See full details on Payhip &rarr;</a>
+              <span class="micro">Instant download &middot; Secure checkout on Payhip</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="product">
+          <div class="cover cv-speed" aria-hidden="true">
+            <span class="cv-kicker">15 impact-ranked checks</span>
+            <span class="cv-title">Store Speed Checklist</span>
+            <span class="cv-meta"><span class="cv-pill">8 pages</span><span class="cv-pill">PDF</span></span>
+            <span class="cv-glyph">15</span>
+          </div>
+          <div class="product-body">
+            <span class="badge">Checklist</span>
+            <h3>Store Speed Checklist &mdash; 15 Checks Ordered by Impact</h3>
+            <div class="price-row"><span class="price">$15</span><span class="price-note">one-time</span></div>
+            <p>Stop guessing what slows down your store. 15 checks ranked by real impact, so you fix the bottlenecks that cost mobile sales first.</p>
+            <ul class="checks">
+              <li><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Mobile LCP &amp; PageSpeed Insights guide</span></li>
+              <li><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>15 checks with a concrete fix and time estimate</span></li>
+              <li><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Before &amp; after scoring sheet and a 7-day action plan</span></li>
+            </ul>
+            <div class="actions">
+              <a class="btn btn-buy" href="https://payhip.com/buy?link=bzH0k">Buy on Payhip &mdash; $15</a>
+              <a class="link-arrow" href="https://payhip.com/b/bzH0k">See full details on Payhip &rarr;</a>
+              <span class="micro">Instant download &middot; Secure checkout on Payhip</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="product">
+          <div class="cover cv-angry" aria-hidden="true">
+            <span class="cv-kicker">40 copy-paste replies</span>
+            <span class="cv-title">The Angry Customer Playbook</span>
+            <span class="cv-meta"><span class="cv-pill">15 pages</span><span class="cv-pill">PDF</span></span>
+            <span class="cv-glyph">40</span>
+          </div>
+          <div class="product-body">
+            <span class="badge">Reply templates</span>
+            <h3>The Angry Customer Playbook &mdash; 40 Copy-Paste Replies</h3>
+            <div class="price-row"><span class="price">$14</span><span class="price-note">one-time</span></div>
+            <p>Angry emails ruin your morning. 40 ready-to-send replies for the 8 situations that cause the most stress, so you can answer calmly in under a minute.</p>
+            <ul class="checks">
+              <li><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>40 reply templates, each with a &ldquo;use when&rdquo; guide</span></li>
+              <li><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Late packages, refunds, angry reviews, chargebacks and more</span></li>
+              <li><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>The 4-part reply formula: Empathy, Facts, Fix, Time</span></li>
+            </ul>
+            <div class="actions">
+              <a class="btn btn-buy" href="https://payhip.com/buy?link=xoQJB">Buy on Payhip &mdash; $14</a>
+              <a class="link-arrow" href="https://payhip.com/b/xoQJB">See full details on Payhip &rarr;</a>
+              <span class="micro">Instant download &middot; Secure checkout on Payhip</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="product">
+          <div class="cover cv-ghost" aria-hidden="true">
+            <span class="cv-kicker">Win back abandoned carts</span>
+            <span class="cv-title">The Ghosted Cart Recovery Kit</span>
+            <span class="cv-meta"><span class="cv-pill">16 pages</span><span class="cv-pill">PDF</span></span>
+            <span class="cv-glyph">12</span>
+          </div>
+          <div class="product-body">
+            <span class="badge">Email &amp; SMS</span>
+            <h3>The Ghosted Cart Recovery Kit</h3>
+            <div class="price-row"><span class="price">$14</span><span class="price-note">one-time</span></div>
+            <p>Most shoppers who add something to their cart don&rsquo;t check out. Ready-to-send messages that bring them back &mdash; without sounding desperate or spammy.</p>
+            <ul class="checks">
+              <li><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>12 win-back emails in 4 flows, plus 15 SMS templates</span></li>
+              <li><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>50 subject lines in 5 styles</span></li>
+              <li><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>10-day timing playbook, discount ladder and weekly tracker</span></li>
+            </ul>
+            <div class="actions">
+              <a class="btn btn-buy" href="https://payhip.com/buy?link=uKRLj">Buy on Payhip &mdash; $14</a>
+              <a class="link-arrow" href="https://payhip.com/b/uKRLj">See full details on Payhip &rarr;</a>
+              <span class="micro">Instant download &middot; Secure checkout on Payhip</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="product">
+          <div class="cover cv-survey" aria-hidden="true">
+            <span class="cv-kicker">6 questions after the sale</span>
+            <span class="cv-title">Post-Purchase Survey Kit</span>
+            <span class="cv-meta"><span class="cv-pill">7 pages</span><span class="cv-pill">PDF</span></span>
+            <span class="cv-glyph">6</span>
+          </div>
+          <div class="product-body">
+            <span class="badge">Research</span>
+            <h3>Post-Purchase Survey Kit &mdash; 6 Questions</h3>
+            <div class="price-row"><span class="price">$14</span><span class="price-note">one-time</span></div>
+            <p>Reviews tell you what buyers liked. Post-purchase surveys show what almost stopped them from buying in the first place.</p>
+            <ul class="checks">
+              <li><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>6-question framework with email templates and timing guide</span></li>
+              <li><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>5-bucket sorting system and tally sheet</span></li>
+              <li><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>30-day fix log and a small-store version</span></li>
+            </ul>
+            <div class="actions">
+              <a class="btn btn-buy" href="https://payhip.com/buy?link=TRzEF">Buy on Payhip &mdash; $14</a>
+              <a class="link-arrow" href="https://payhip.com/b/TRzEF">See full details on Payhip &rarr;</a>
+              <span class="micro">Instant download &middot; Secure checkout on Payhip</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="product">
+          <div class="cover cv-ship" aria-hidden="true">
+            <span class="cv-kicker">Plain-language policies</span>
+            <span class="cv-title">Shipping &amp; Returns Policy Pack</span>
+            <span class="cv-meta"><span class="cv-pill">6 pages</span><span class="cv-pill">PDF</span></span>
+            <span class="cv-glyph">3</span>
+          </div>
+          <div class="product-body">
+            <span class="badge">Policy templates</span>
+            <h3>Shipping &amp; Returns Policy Pack</h3>
+            <div class="price-row"><span class="price">$12</span><span class="price-note">one-time</span></div>
+            <p>Stop losing sales to vague shipping times and confusing return rules. Three complete policy templates written in plain language.</p>
+            <ul class="checks">
+              <li><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Shipping, returns &amp; refunds, damaged or wrong orders</span></li>
+              <li><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>10-minute decision worksheet to map your numbers</span></li>
+              <li><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Publish &amp; link checklist and plain-language final check</span></li>
+            </ul>
+            <div class="actions">
+              <a class="btn btn-buy" href="https://payhip.com/buy?link=uLcEd">Buy on Payhip &mdash; $12</a>
+              <a class="link-arrow" href="https://payhip.com/b/uLcEd">See full details on Payhip &rarr;</a>
+              <span class="micro">Instant download &middot; Secure checkout on Payhip</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="product">
+          <div class="cover cv-copy" aria-hidden="true">
+            <span class="cv-kicker">12 lines that remove hesitation</span>
+            <span class="cv-title">Checkout Copy Swipe File</span>
+            <span class="cv-meta"><span class="cv-pill">7 pages</span><span class="cv-pill">PDF</span></span>
+            <span class="cv-glyph">12</span>
+          </div>
+          <div class="product-body">
+            <span class="badge">Swipe file</span>
+            <h3>Checkout Copy Swipe File &mdash; 12 Lines</h3>
+            <div class="price-row"><span class="price">$7</span><span class="price-note">one-time</span></div>
+            <p>Most checkout drop-off is a wording problem, not a design problem. 12 exact lines to paste into your checkout.</p>
+            <ul class="checks">
+              <li><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Buttons, shipping note, field helper text and error messages</span></li>
+              <li><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Where each line goes and why it works</span></li>
+              <li><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>A simple testing method and a tracking sheet</span></li>
+            </ul>
+            <div class="actions">
+              <a class="btn btn-buy" href="https://payhip.com/buy?link=JceCo">Buy on Payhip &mdash; $7</a>
+              <a class="link-arrow" href="https://payhip.com/b/JceCo">See full details on Payhip &rarr;</a>
+              <span class="micro">Instant download &middot; Secure checkout on Payhip</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Group B: work, money & focus -->
+      <div class="group-head">
+        <h3>For work, money &amp; focus</h3>
+        <span class="group-count">4 packs</span>
+      </div>
+      <div class="products-grid">
+
+        <article class="product">
+          <div class="cover cv-clear" aria-hidden="true">
+            <span class="cv-kicker">Offline budget app</span>
+            <span class="cv-title">Clearbook</span>
+            <span class="cv-meta"><span class="cv-pill">Single file</span><span class="cv-pill">Works offline</span></span>
+            <span class="cv-glyph">$</span>
+          </div>
+          <div class="product-body">
+            <span class="badge">Budget app</span>
+            <h3>Clearbook &mdash; Offline Personal Budget App</h3>
+            <div class="price-row"><span class="price">$25</span><span class="price-note">one-time</span></div>
+            <p>A complete personal budget app in a single file. One payment, no subscription, no account. Track spending, set monthly limits, watch subscriptions and reach savings goals.</p>
+            <ul class="checks">
+              <li><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Track spending and set monthly limits</span></li>
+              <li><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Watch subscriptions and reach savings goals</span></li>
+              <li><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Works offline &mdash; your numbers stay on your own device</span></li>
+            </ul>
+            <div class="actions">
+              <a class="btn btn-buy" href="https://payhip.com/buy?link=1DGE2">Buy on Payhip &mdash; $25</a>
+              <a class="link-arrow" href="https://payhip.com/b/1DGE2">See full details on Payhip &rarr;</a>
               <span class="micro">Instant download &middot; Secure checkout on Payhip</span>
             </div>
           </div>
@@ -393,7 +593,7 @@
             <span class="cv-glyph">90</span>
           </div>
           <div class="product-body">
-            <span class="badge">On sale</span>
+            <span class="badge">90-day system</span>
             <h3>The Architecture of Effectiveness</h3>
             <div class="price-row"><span class="price">$22</span><span class="price-note">one-time</span></div>
             <p>A 90-day system for people whose calendar is full while their biggest goal has not moved since summer.</p>
@@ -404,7 +604,57 @@
             </ul>
             <div class="actions">
               <a class="btn btn-buy" href="https://payhip.com/buy?link=iwvl2">Buy on Payhip &mdash; $22</a>
-              <a class="link-arrow" href="https://github.com/jakubsurowiec312-commits/architecture-of-effectiveness">What is inside &rarr;</a>
+              <a class="link-arrow" href="https://payhip.com/b/iwvl2">See full details on Payhip &rarr;</a>
+              <span class="micro">Instant download &middot; Secure checkout on Payhip</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="product">
+          <div class="cover cv-prompts" aria-hidden="true">
+            <span class="cv-kicker">Ready-to-use prompts</span>
+            <span class="cv-title">40 AI Prompts for Small Service Businesses</span>
+            <span class="cv-meta"><span class="cv-pill">PDF</span><span class="cv-pill">Any AI chat tool</span></span>
+            <span class="cv-glyph">40</span>
+          </div>
+          <div class="product-body">
+            <span class="badge">AI prompts</span>
+            <h3>40 AI Prompts for Service Businesses</h3>
+            <div class="price-row"><span class="price">$12</span><span class="price-note">one-time</span></div>
+            <p>Copy a prompt into ChatGPT, Claude or Gemini, fill in the brackets and get a professional message in seconds.</p>
+            <ul class="checks">
+              <li><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Quotes, three-tier pricing &amp; follow-ups</span></li>
+              <li><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Reviews, reminders, deposits, late payments</span></li>
+              <li><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>30 days of post ideas &amp; business admin</span></li>
+            </ul>
+            <div class="actions">
+              <a class="btn btn-buy" href="https://payhip.com/buy?link=KRhQz">Buy on Payhip &mdash; $12</a>
+              <a class="link-arrow" href="https://payhip.com/b/KRhQz">See full details on Payhip &rarr;</a>
+              <span class="micro">Instant download &middot; Secure checkout on Payhip</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="product">
+          <div class="cover cv-reset" aria-hidden="true">
+            <span class="cv-kicker">Printable worksheets</span>
+            <span class="cv-title">The Everyday Reset Kit</span>
+            <span class="cv-meta"><span class="cv-pill">13 pages</span><span class="cv-pill">A4 / Letter</span></span>
+            <span class="cv-glyph">13</span>
+          </div>
+          <div class="product-body">
+            <span class="badge">Printable worksheets</span>
+            <h3>The Everyday Reset Kit</h3>
+            <div class="price-row"><span class="price">$9.99</span><span class="price-note">one-time</span></div>
+            <p>13 printable worksheets for money, time and the small stuff that keeps slipping: bills, meals, subscriptions, routines.</p>
+            <ul class="checks">
+              <li><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Budget, spending, bills &amp; savings</span></li>
+              <li><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Weekly &amp; daily planning, habits, meals</span></li>
+              <li><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Undated &mdash; start any day, print only what you need</span></li>
+            </ul>
+            <div class="actions">
+              <a class="btn btn-buy" href="https://payhip.com/buy?link=Uf6i4">Buy on Payhip &mdash; $9.99</a>
+              <a class="link-arrow" href="https://payhip.com/b/Uf6i4">See full details on Payhip &rarr;</a>
               <span class="micro">Instant download &middot; Secure checkout on Payhip</span>
             </div>
           </div>
@@ -421,7 +671,7 @@
       <div class="section-head">
         <span class="kicker">Free to use</span>
         <h2>Try something free first.</h2>
-        <p class="section-lead">No sign-up, no trial, no card. QuoteCraft and RateRight run in your browser and your client data never leaves your device; the planner is a free PDF you print at home.</p>
+        <p class="section-lead">No sign-up, no trial, no card. QuoteCraft and RateRight run in your browser and your client data never leaves your device.</p>
       </div>
 
       <div class="tools-grid">
@@ -443,19 +693,6 @@
           <div class="actions">
             <a class="btn btn-outline" href="https://jakubsurowiec312-commits.github.io/rate-right/">Open RateRight &mdash; free</a>
             <div class="tool-links"><a class="link-arrow" href="https://github.com/jakubsurowiec312-commits/rate-right">Source on GitHub &rarr;</a></div>
-          </div>
-        </article>
-
-        <article class="tool">
-          <div class="tool-head"><span class="tool-icon t3" aria-hidden="true">90</span><span class="free-pill">Free PDF</span></div>
-          <h3>The 90-Day Planner</h3>
-          <p>One goal, 90 days, 15 minutes a week. A 13-page printable A4 planner with a goal card, habit chain and weekly review.</p>
-          <div class="actions">
-            <a class="btn btn-outline" href="https://the-90-day-planner-qlepp8.freebuff.site/90-Day-Planner.pdf">Download the free PDF</a>
-            <div class="tool-links">
-              <a class="link-arrow" href="https://the-90-day-planner-qlepp8.freebuff.site">Preview the pages &rarr;</a>
-              <a class="link-arrow" href="https://github.com/jakubsurowiec312-commits/90-day-planner">GitHub &rarr;</a>
-            </div>
           </div>
         </article>
 
@@ -482,7 +719,7 @@
         <div class="step">
           <span class="num">01</span>
           <h3>Pick a pack</h3>
-          <p>Read what is inside on this page or on the product&rsquo;s GitHub page. Every pack is a PDF &mdash; nothing is shipped.</p>
+          <p>Read what is inside on this page or on the product&rsquo;s Payhip page. Every pack is a digital download &mdash; nothing is shipped.</p>
         </div>
         <div class="step">
           <span class="num">02</span>
@@ -508,7 +745,7 @@
       <div class="faq">
         <details>
           <summary>What do I get after paying?</summary>
-          <p>A download link from Payhip straight away. Every pack is a PDF; nothing is shipped and there is no app to install.</p>
+          <p>A download link from Payhip straight away. Every pack is a digital download; nothing is shipped.</p>
         </details>
         <details>
           <summary>Is this a subscription?</summary>
@@ -517,6 +754,10 @@
         <details>
           <summary>How do I pay?</summary>
           <p>Payhip handles the payment and the receipt. The checkout page shows the payment methods available in your country.</p>
+        </details>
+        <details>
+          <summary>Which pack should I start with?</summary>
+          <p>If you run an online store, start with the Checkout Copy Swipe File ($7) or the Store Speed Checklist ($15). If you want one goal done in the next 90 days, start with The 90-Day Planner ($9).</p>
         </details>
         <details>
           <summary>Can I use the files in my own business?</summary>
@@ -528,7 +769,7 @@
         </details>
         <details>
           <summary>Are the tools on this page really free?</summary>
-          <p>Yes. QuoteCraft, RateRight and The 90-Day Planner are free with no sign-up. Use them before you decide to buy anything.</p>
+          <p>Yes. QuoteCraft and RateRight are free browser tools with no sign-up. Use them before you decide to buy anything.</p>
         </details>
       </div>
     </div>
@@ -551,7 +792,7 @@
 
 <footer>
   <div class="wrap foot-in">
-    <div>&copy; 2026 Jakub Surowiec &middot; digital products for small businesses</div>
+    <div>&copy; 2026 HelooYiv &middot; digital products for small businesses</div>
     <div class="foot-links">
       <a href="https://payhip.com/HelooYiv">Store</a>
       <a href="https://payhip.com/HelooYiv/contact">Contact</a>
