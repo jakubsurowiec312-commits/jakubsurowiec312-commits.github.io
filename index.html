@@ -97,13 +97,12 @@
   .cv-meta{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
   .cv-pill{font-size:11px;font-weight:700;padding:4px 9px;border-radius:999px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.24)}
   .cv-glyph{position:absolute;right:2px;bottom:-34px;z-index:0;font-family:var(--display);font-weight:700;font-size:176px;line-height:1;letter-spacing:-.06em;opacity:.15;pointer-events:none;user-select:none}
-  .cv-bundle{background:linear-gradient(135deg,#f9d271 0%,#ef9d3a 58%,#dc6f1e 100%);color:#241605}
-  .cv-bundle .cv-pill{background:rgba(36,22,5,.10);border-color:rgba(36,22,5,.22)}
   .cv-prompts{background:linear-gradient(135deg,#1e3a8a 0%,#4338ca 62%,#6d28d9 100%)}
   .cv-reset{background:linear-gradient(135deg,#0f5132 0%,#0f766e 60%,#0d9488 100%)}
   .cv-arch{background:linear-gradient(135deg,#14181f 0%,#283040 68%,#414c61 100%)}
   .cv-arch .cv-glyph{color:#f6c453;opacity:.2}
   .cv-plan{background:linear-gradient(135deg,#1f4037 0%,#2f6a58 62%,#bf6447 130%)}
+  .cv-plan .cv-glyph{color:#f6c453;opacity:.2}
 
   /* ---------- products ---------- */
   .section{padding:70px 0}
@@ -113,12 +112,11 @@
   .section-lead{color:var(--ink-2);font-size:17px;margin:0;max-width:64ch}
 
   .featured{display:grid;grid-template-columns:1fr 1.08fr;background:#fff;border:1px solid var(--line);border-radius:26px;overflow:hidden;margin-bottom:22px;box-shadow:var(--shadow)}
-  .featured-art{background:linear-gradient(140deg,#ffedc9,#ffe0b0 55%,#ffd28a);padding:32px;display:flex;align-items:center}
-  .featured-art .cover{width:100%;min-height:300px;box-shadow:0 26px 52px rgba(120,60,10,.28)}
+  .featured-art{background:linear-gradient(140deg,#e8f0ea,#efe6d6 70%,#f7dcc4);padding:32px;display:flex;align-items:center}
+  .featured-art .cover{width:100%;min-height:300px;box-shadow:0 26px 52px rgba(31,64,55,.28)}
   .featured-art .cv-title{font-size:clamp(24px,2.6vw,34px)}
   .featured-body{padding:36px 38px;display:flex;flex-direction:column}
   .badge{display:inline-flex;align-items:center;gap:6px;align-self:flex-start;font-size:11px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;padding:5px 11px;border-radius:999px;background:#fff3e0;color:#8a4b00;border:1px solid #f3d49c}
-  .badge.bundle{background:#fef1d6;color:#7a4300;border-color:#ecc77d}
   .featured-body h3{font-family:var(--display);font-weight:600;font-size:clamp(25px,2.6vw,34px);line-height:1.1;letter-spacing:-.01em;margin:14px 0 6px}
   .price-row{display:flex;align-items:baseline;gap:11px;margin:10px 0 6px;flex-wrap:wrap}
   .price{font-size:36px;font-weight:800;letter-spacing:-.02em;line-height:1}
@@ -227,14 +225,13 @@
     .btn,.product{transition:none}
   }
 </style>
-<script src="https://payhip.com/payhip.js" async></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
 <div class="promo">
-  <span><span class="dot"></span> <b>Bundle deal:</b> 15 message templates + 40 AI prompts &mdash; $35</span>
-  <a class="payhip-buy-button" href="https://payhip.com/b/Lh8E5" data-product="Lh8E5" data-theme="none" data-method="overlay">Get the bundle &rarr;</a>
+  <span><span class="dot"></span> <b>New in the shop:</b> The 90-Day Planner &mdash; 13 printable A4 pages, $9</span>
+  <a href="https://payhip.com/buy?link=xKvIy">Get it on Payhip &rarr;</a>
 </div>
 
 <header class="nav">
@@ -251,7 +248,7 @@
       <a href="https://payhip.com/HelooYiv">Store</a>
       <a href="https://github.com/jakubsurowiec312-commits">GitHub</a>
     </nav>
-    <a class="btn btn-nav payhip-buy-button" href="https://payhip.com/b/Lh8E5" data-product="Lh8E5" data-theme="none" data-method="overlay">Buy the bundle</a>
+    <a class="btn btn-nav" href="https://payhip.com/buy?link=xKvIy">Buy the planner &mdash; $9</a>
   </div>
 </header>
 
@@ -265,7 +262,7 @@
         <h1>Stop writing the same messages <em>from scratch</em>.</h1>
         <p class="lead">Copy-and-send templates, AI prompts and printable planners for the awkward parts of running a small business &mdash; quotes, no-shows, late payments, price rises. Buy once on Payhip, download instantly. Three free tools are on this page too.</p>
         <div class="cta-row">
-          <a class="btn btn-buy payhip-buy-button" href="https://payhip.com/b/Lh8E5" data-product="Lh8E5" data-theme="none" data-method="overlay" style="width:auto">Get the bundle &mdash; $35</a>
+          <a class="btn btn-buy" href="https://payhip.com/buy?link=xKvIy">Get The 90-Day Planner &mdash; $9</a>
           <a class="btn btn-ghost" href="#products">See all four packs</a>
         </div>
         <ul class="trust">
@@ -287,10 +284,10 @@
           <span class="cv-title">40 AI Prompts for Small Businesses</span>
           <span class="cv-glyph">40</span>
         </div>
-        <div class="cover cv-bundle stack-c">
-          <span class="cv-kicker">Bundle &middot; 2 packs in 1</span>
-          <span class="cv-title">Quick-Start Swipe File <em>+ 40 AI Prompts</em></span>
-          <span class="cv-glyph">&ldquo;</span>
+        <div class="cover cv-plan stack-c">
+          <span class="cv-kicker">Printable A4 planner</span>
+          <span class="cv-title">The 90-Day Planner</span>
+          <span class="cv-glyph">90</span>
         </div>
         <span class="float-badge"><span class="dot"></span>PDF &middot; instant download</span>
       </div>
@@ -306,30 +303,30 @@
         <p class="section-lead">Every pack is a PDF you download the moment Payhip confirms payment. No accounts, no renewals. Checkout, payment and delivery are handled by Payhip.</p>
       </div>
 
-      <!-- Featured bundle -->
+      <!-- Featured product: The 90-Day Planner -->
       <article class="featured">
         <div class="featured-art" aria-hidden="true">
-          <div class="cover cv-bundle">
-            <span class="cv-kicker">Bundle &middot; 2 packs in 1</span>
-            <span class="cv-title"><span>Quick-Start Swipe File</span><em>+ 40 AI Prompts</em></span>
-            <span class="cv-meta"><span class="cv-pill">15 templates</span><span class="cv-pill">40 prompts</span><span class="cv-pill">Instant PDF</span></span>
-            <span class="cv-glyph">&ldquo;</span>
+          <div class="cover cv-plan">
+            <span class="cv-kicker">Printable A4 planner</span>
+            <span class="cv-title"><span>The 90-Day Planner</span><em>From goal to first real change</em></span>
+            <span class="cv-meta"><span class="cv-pill">13 pages</span><span class="cv-pill">A4 PDF</span><span class="cv-pill">Print at home</span></span>
+            <span class="cv-glyph">90</span>
           </div>
         </div>
         <div class="featured-body">
-          <span class="badge bundle">Best value &middot; 2 packs in one</span>
-          <h3>Quick-Start Swipe File + 40 AI Prompts</h3>
-          <div class="price-row"><span class="price">$35</span><span class="price-note">one-time &middot; both packs included</span></div>
-          <p>The fastest fix for the messages you rewrite every week: 15 real-world examples and fill-in templates, plus the complete 40-prompt pack for anything that comes up next. Written for trades, freelancers and one-person businesses.</p>
+          <span class="badge">New &middot; featured pack</span>
+          <h3>The 90-Day Planner &mdash; From Goal to First Real Change</h3>
+          <div class="price-row"><span class="price">$9</span><span class="price-note">one-time &middot; 13-page A4 PDF</span></div>
+          <p>Turn one goal into real change in 90 days. Rate 8 areas of life, pick the one goal that matters, set three monthly milestones and check in for 15 minutes a week &mdash; no empty slogans and no clutter. Print it again for every new 90-day cycle.</p>
           <ul class="checks">
-            <li><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>15 message examples &amp; fill-in templates &mdash; quotes, follow-ups, reviews, late payments</span></li>
-            <li><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Full 40 AI Prompts pack (sold separately for $12)</span></li>
-            <li><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Handles the hard ones: &ldquo;too expensive&rdquo;, no-shows, refunds, price rises</span></li>
-            <li><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Copy, adapt and send the same day</span></li>
+            <li><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>13 printable A4 pages: wheel of life, goal page, 3-stage plan, monthly pages, habit tracker and weekly review</span></li>
+            <li><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Made to be filled in by hand &mdash; print at home or at a print shop</span></li>
+            <li><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Not dated &mdash; start any day and print it again next quarter</span></li>
+            <li><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Instant digital download on Payhip &mdash; PDF only, nothing is shipped</span></li>
           </ul>
           <div class="actions">
-            <a class="btn btn-buy payhip-buy-button" href="https://payhip.com/b/Lh8E5" data-product="Lh8E5" data-theme="none" data-method="overlay">Buy the bundle on Payhip &mdash; $35</a>
-            <a class="link-arrow" href="https://github.com/jakubsurowiec312-commits/quick-start-swipe-file">What is inside &rarr;</a>
+            <a class="btn btn-buy" href="https://payhip.com/buy?link=xKvIy">Buy The 90-Day Planner &mdash; $9</a>
+            <a class="link-arrow" href="https://payhip.com/b/xKvIy">See full details on Payhip &rarr;</a>
             <span class="micro"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><rect x="4" y="9" width="12" height="8" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M7 9V7a3 3 0 016 0v2" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>Secure checkout on Payhip &middot; Instant download</span>
           </div>
         </div>
@@ -356,7 +353,7 @@
               <li><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>30 days of post ideas &amp; business admin</span></li>
             </ul>
             <div class="actions">
-              <a class="btn btn-buy payhip-buy-button" href="https://payhip.com/b/KRhQz" data-product="KRhQz" data-theme="none" data-method="overlay">Buy on Payhip &mdash; $12</a>
+              <a class="btn btn-buy" href="https://payhip.com/buy?link=KRhQz">Buy on Payhip &mdash; $12</a>
               <a class="link-arrow" href="https://github.com/jakubsurowiec312-commits/ai-prompts-small-service-businesses">What is inside &rarr;</a>
               <span class="micro">Instant download &middot; Secure checkout on Payhip</span>
             </div>
@@ -381,7 +378,7 @@
               <li><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Undated &mdash; start any day, print only what you need</span></li>
             </ul>
             <div class="actions">
-              <a class="btn btn-buy payhip-buy-button" href="https://payhip.com/b/Uf6i4" data-product="Uf6i4" data-theme="none" data-method="overlay">Buy on Payhip &mdash; $9.99</a>
+              <a class="btn btn-buy" href="https://payhip.com/buy?link=Uf6i4">Buy on Payhip &mdash; $9.99</a>
               <a class="link-arrow" href="https://github.com/jakubsurowiec312-commits/everyday-reset-kit">What is inside &rarr;</a>
               <span class="micro">Instant download &middot; Secure checkout on Payhip</span>
             </div>
@@ -406,7 +403,7 @@
               <li><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Weekly navigation sheets &mdash; print or fill in on a tablet</span></li>
             </ul>
             <div class="actions">
-              <a class="btn btn-buy payhip-buy-button" href="https://payhip.com/b/iwvl2" data-product="iwvl2" data-theme="none" data-method="overlay">Buy on Payhip &mdash; $22</a>
+              <a class="btn btn-buy" href="https://payhip.com/buy?link=iwvl2">Buy on Payhip &mdash; $22</a>
               <a class="link-arrow" href="https://github.com/jakubsurowiec312-commits/architecture-of-effectiveness">What is inside &rarr;</a>
               <span class="micro">Instant download &middot; Secure checkout on Payhip</span>
             </div>
@@ -467,9 +464,9 @@
       <div class="upsell">
         <div>
           <strong>Need the words for the hard conversations?</strong>
-          <p>The Quick-Start Swipe File bundle has 15 finished examples and 40 AI prompts for &ldquo;too expensive&rdquo;, no-shows, refunds and late payments &mdash; $35, instant download.</p>
+          <p>40 AI Prompts for Small Service Businesses covers quotes, follow-ups, reviews and late payments &mdash; copy a prompt, fill in the brackets and send a professional message in seconds. $12, instant download.</p>
         </div>
-        <a class="btn btn-amber payhip-buy-button" href="https://payhip.com/b/Lh8E5" data-product="Lh8E5" data-theme="none" data-method="overlay">Get the bundle &mdash; $35</a>
+        <a class="btn btn-amber" href="https://payhip.com/buy?link=KRhQz">Get the prompts &mdash; $12</a>
       </div>
     </div>
   </section>
@@ -541,10 +538,10 @@
   <section class="cta-band">
     <div class="wrap cta-in">
       <span class="kicker">Ready when you are</span>
-      <h2>Start with the bundle.</h2>
-      <p>15 message templates and 40 AI prompts in one $35 bundle. One payment, instant download through Payhip.</p>
+      <h2>Start with The 90-Day Planner.</h2>
+      <p>One goal, 90 days, 15 minutes a week. A 13-page printable A4 planner for $9 &mdash; one payment, instant download through Payhip.</p>
       <div class="cta-row">
-        <a class="btn btn-amber payhip-buy-button" href="https://payhip.com/b/Lh8E5" data-product="Lh8E5" data-theme="none" data-method="overlay">Buy the bundle &mdash; $35</a>
+        <a class="btn btn-amber" href="https://payhip.com/buy?link=xKvIy">Buy the planner &mdash; $9</a>
         <a class="btn btn-light-ghost" href="https://payhip.com/HelooYiv">Visit the Payhip store</a>
       </div>
     </div>
