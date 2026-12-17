@@ -113,6 +113,15 @@
   .cv-ship{background:linear-gradient(135deg,#0f2a43 0%,#155e75 58%,#0e7490 130%)}
   .cv-copy{background:linear-gradient(135deg,#4a044e 0%,#a21caf 58%,#ec4899 130%)}
 
+
+  .cover-img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:16px;box-shadow:0 16px 34px rgba(19,23,34,.16)}
+  .featured-art .cover-img{width:100%;box-shadow:0 26px 52px rgba(120,60,10,.28)}
+  .product .cover-img{border-radius:14px}
+  .hero-art .cover-img{position:absolute;border-radius:16px}
+  .hero-art .stack-a{width:74%;right:0;top:0;transform:rotate(3deg);z-index:1}
+  .hero-art .stack-b{width:62%;left:0;top:30%;transform:rotate(-4deg);z-index:2}
+  .hero-art .stack-c{width:70%;right:2%;top:56%;transform:rotate(-1.5deg);z-index:3}
+
   /* ---------- products ---------- */
   .section{padding:70px 0}
   .section-head{max-width:720px;margin-bottom:34px}
@@ -286,21 +295,9 @@
       </div>
 
       <div class="hero-art" aria-hidden="true">
-        <div class="cover cv-arch stack-a">
-          <span class="cv-kicker">90-day system</span>
-          <span class="cv-title">The Architecture of Effectiveness</span>
-          <span class="cv-glyph">90</span>
-        </div>
-        <div class="cover cv-prompts stack-b">
-          <span class="cv-kicker">Copy &middot; paste &middot; send</span>
-          <span class="cv-title">40 AI Prompts for Small Businesses</span>
-          <span class="cv-glyph">40</span>
-        </div>
-        <div class="cover cv-plan stack-c">
-          <span class="cv-kicker">Printable A4 planner</span>
-          <span class="cv-title">The 90-Day Planner</span>
-          <span class="cv-glyph">90</span>
-        </div>
+        <img class="cover-img stack-a" src="assets/iwvl2.svg" alt="" width="1200" height="900">
+        <img class="cover-img stack-b" src="assets/KRhQz.svg" alt="" width="1200" height="900">
+        <img class="cover-img stack-c" src="assets/xKvIy.svg" alt="" width="1200" height="900">
         <span class="float-badge"><span class="dot"></span>PDF &middot; instant download</span>
       </div>
     </div>
@@ -317,13 +314,8 @@
 
       <!-- Featured product: The 90-Day Planner -->
       <article class="featured">
-        <div class="featured-art" aria-hidden="true">
-          <div class="cover cv-plan">
-            <span class="cv-kicker">Printable A4 planner</span>
-            <span class="cv-title"><span>The 90-Day Planner</span><em>From goal to first real change</em></span>
-            <span class="cv-meta"><span class="cv-pill">13 pages</span><span class="cv-pill">A4 PDF</span><span class="cv-pill">Print at home</span></span>
-            <span class="cv-glyph">90</span>
-          </div>
+        <div class="featured-art">
+          <img class="cover-img" src="assets/xKvIy.svg" alt="The 90-Day Planner — printable A4 planner cover" width="1200" height="900">
         </div>
         <div class="featured-body">
           <span class="badge">New &middot; featured pack</span>
@@ -352,12 +344,7 @@
       <div class="products-grid">
 
         <article class="product">
-          <div class="cover cv-cartguard" aria-hidden="true">
-            <span class="cv-kicker">30-point checkout audit</span>
-            <span class="cv-title">CartGuard</span>
-            <span class="cv-meta"><span class="cv-pill">30 checks</span><span class="cv-pill">PDF guide</span></span>
-            <span class="cv-glyph">30</span>
-          </div>
+          <img class="cover-img" src="assets/3FmhB.svg" alt="CartGuard — 30-point checkout audit for small shops" width="1200" height="900" loading="lazy">
           <div class="product-body">
             <span class="badge">Checkout audit</span>
             <h3>CartGuard &mdash; 30-Point Checkout Audit for Small Shops</h3>
@@ -377,12 +364,7 @@
         </article>
 
         <article class="product">
-          <div class="cover cv-kosz" aria-hidden="true">
-            <span class="cv-kicker">Checkout &amp; funnel playbook</span>
-            <span class="cv-title">Kosztr&oacute;&#380;</span>
-            <span class="cv-meta"><span class="cv-pill">PDF playbook</span></span>
-            <span class="cv-glyph">K</span>
-          </div>
+          <img class="cover-img" src="assets/9Pxa0.svg" alt="Kosztróż — e-commerce checkout and funnel monitoring playbook" width="1200" height="900" loading="lazy">
           <div class="product-body">
             <span class="badge">Playbook</span>
             <h3>Kosztr&oacute;&#380; &mdash; E-Commerce Checkout &amp; Funnel Monitoring Playbook</h3>
@@ -402,12 +384,7 @@
         </article>
 
         <article class="product">
-          <div class="cover cv-speed" aria-hidden="true">
-            <span class="cv-kicker">15 impact-ranked checks</span>
-            <span class="cv-title">Store Speed Checklist</span>
-            <span class="cv-meta"><span class="cv-pill">8 pages</span><span class="cv-pill">PDF</span></span>
-            <span class="cv-glyph">15</span>
-          </div>
+          <img class="cover-img" src="assets/bzH0k.svg" alt="Store Speed Checklist — 15 impact-ranked checks" width="1200" height="900" loading="lazy">
           <div class="product-body">
             <span class="badge">Checklist</span>
             <h3>Store Speed Checklist &mdash; 15 Checks Ordered by Impact</h3>
@@ -427,12 +404,7 @@
         </article>
 
         <article class="product">
-          <div class="cover cv-angry" aria-hidden="true">
-            <span class="cv-kicker">40 copy-paste replies</span>
-            <span class="cv-title">The Angry Customer Playbook</span>
-            <span class="cv-meta"><span class="cv-pill">15 pages</span><span class="cv-pill">PDF</span></span>
-            <span class="cv-glyph">40</span>
-          </div>
+          <img class="cover-img" src="assets/xoQJB.svg" alt="The Angry Customer Playbook — 40 copy-paste replies" width="1200" height="900" loading="lazy">
           <div class="product-body">
             <span class="badge">Reply templates</span>
             <h3>The Angry Customer Playbook &mdash; 40 Copy-Paste Replies</h3>
@@ -452,12 +424,7 @@
         </article>
 
         <article class="product">
-          <div class="cover cv-ghost" aria-hidden="true">
-            <span class="cv-kicker">Win back abandoned carts</span>
-            <span class="cv-title">The Ghosted Cart Recovery Kit</span>
-            <span class="cv-meta"><span class="cv-pill">16 pages</span><span class="cv-pill">PDF</span></span>
-            <span class="cv-glyph">12</span>
-          </div>
+          <img class="cover-img" src="assets/uKRLj.svg" alt="The Ghosted Cart Recovery Kit — win-back emails and SMS" width="1200" height="900" loading="lazy">
           <div class="product-body">
             <span class="badge">Email &amp; SMS</span>
             <h3>The Ghosted Cart Recovery Kit</h3>
@@ -477,12 +444,7 @@
         </article>
 
         <article class="product">
-          <div class="cover cv-survey" aria-hidden="true">
-            <span class="cv-kicker">6 questions after the sale</span>
-            <span class="cv-title">Post-Purchase Survey Kit</span>
-            <span class="cv-meta"><span class="cv-pill">7 pages</span><span class="cv-pill">PDF</span></span>
-            <span class="cv-glyph">6</span>
-          </div>
+          <img class="cover-img" src="assets/TRzEF.svg" alt="Post-Purchase Survey Kit — 6 questions after the sale" width="1200" height="900" loading="lazy">
           <div class="product-body">
             <span class="badge">Research</span>
             <h3>Post-Purchase Survey Kit &mdash; 6 Questions</h3>
@@ -502,12 +464,7 @@
         </article>
 
         <article class="product">
-          <div class="cover cv-ship" aria-hidden="true">
-            <span class="cv-kicker">Plain-language policies</span>
-            <span class="cv-title">Shipping &amp; Returns Policy Pack</span>
-            <span class="cv-meta"><span class="cv-pill">6 pages</span><span class="cv-pill">PDF</span></span>
-            <span class="cv-glyph">3</span>
-          </div>
+          <img class="cover-img" src="assets/uLcEd.svg" alt="Shipping & Returns Policy Pack — plain-language policy templates" width="1200" height="900" loading="lazy">
           <div class="product-body">
             <span class="badge">Policy templates</span>
             <h3>Shipping &amp; Returns Policy Pack</h3>
@@ -527,12 +484,7 @@
         </article>
 
         <article class="product">
-          <div class="cover cv-copy" aria-hidden="true">
-            <span class="cv-kicker">12 lines that remove hesitation</span>
-            <span class="cv-title">Checkout Copy Swipe File</span>
-            <span class="cv-meta"><span class="cv-pill">7 pages</span><span class="cv-pill">PDF</span></span>
-            <span class="cv-glyph">12</span>
-          </div>
+          <img class="cover-img" src="assets/JceCo.svg" alt="Checkout Copy Swipe File — 12 lines that remove hesitation" width="1200" height="900" loading="lazy">
           <div class="product-body">
             <span class="badge">Swipe file</span>
             <h3>Checkout Copy Swipe File &mdash; 12 Lines</h3>
@@ -561,12 +513,7 @@
       <div class="products-grid">
 
         <article class="product">
-          <div class="cover cv-clear" aria-hidden="true">
-            <span class="cv-kicker">Offline budget app</span>
-            <span class="cv-title">Clearbook</span>
-            <span class="cv-meta"><span class="cv-pill">Single file</span><span class="cv-pill">Works offline</span></span>
-            <span class="cv-glyph">$</span>
-          </div>
+          <img class="cover-img" src="assets/1DGE2.svg" alt="Clearbook — offline personal budget app" width="1200" height="900" loading="lazy">
           <div class="product-body">
             <span class="badge">Budget app</span>
             <h3>Clearbook &mdash; Offline Personal Budget App</h3>
@@ -586,12 +533,7 @@
         </article>
 
         <article class="product">
-          <div class="cover cv-arch" aria-hidden="true">
-            <span class="cv-kicker">90-day system</span>
-            <span class="cv-title">The Architecture of Effectiveness</span>
-            <span class="cv-meta"><span class="cv-pill">PDF guide + workbook</span></span>
-            <span class="cv-glyph">90</span>
-          </div>
+          <img class="cover-img" src="assets/iwvl2.svg" alt="The Architecture of Effectiveness — 90-day productivity system" width="1200" height="900" loading="lazy">
           <div class="product-body">
             <span class="badge">90-day system</span>
             <h3>The Architecture of Effectiveness</h3>
@@ -611,12 +553,7 @@
         </article>
 
         <article class="product">
-          <div class="cover cv-prompts" aria-hidden="true">
-            <span class="cv-kicker">Ready-to-use prompts</span>
-            <span class="cv-title">40 AI Prompts for Small Service Businesses</span>
-            <span class="cv-meta"><span class="cv-pill">PDF</span><span class="cv-pill">Any AI chat tool</span></span>
-            <span class="cv-glyph">40</span>
-          </div>
+          <img class="cover-img" src="assets/KRhQz.svg" alt="40 AI Prompts for Small Service Businesses" width="1200" height="900" loading="lazy">
           <div class="product-body">
             <span class="badge">AI prompts</span>
             <h3>40 AI Prompts for Service Businesses</h3>
@@ -636,12 +573,7 @@
         </article>
 
         <article class="product">
-          <div class="cover cv-reset" aria-hidden="true">
-            <span class="cv-kicker">Printable worksheets</span>
-            <span class="cv-title">The Everyday Reset Kit</span>
-            <span class="cv-meta"><span class="cv-pill">13 pages</span><span class="cv-pill">A4 / Letter</span></span>
-            <span class="cv-glyph">13</span>
-          </div>
+          <img class="cover-img" src="assets/Uf6i4.svg" alt="The Everyday Reset Kit — 13 printable worksheets" width="1200" height="900" loading="lazy">
           <div class="product-body">
             <span class="badge">Printable worksheets</span>
             <h3>The Everyday Reset Kit</h3>
