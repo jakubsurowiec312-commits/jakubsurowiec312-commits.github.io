@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200">
+<rect width="1600" height="1200" fill="#0A1122"/>
+<circle cx="1420" cy="90" r="430" fill="#14B8A6" opacity="0.14"/>
+<circle cx="90" cy="1150" r="390" fill="#F2B33D" opacity="0.12"/>
+<rect x="110" y="105" width="110" height="14" rx="7" fill="#F2B33D"/>
+<text x="250" y="122" font-family="DejaVu Sans, Arial, sans-serif" font-size="42" font-weight="bold" letter-spacing="6" fill="#F2B33D">CARTROUNDS</text>
+<text x="110" y="245" font-family="DejaVu Sans, Arial, sans-serif" font-size="44" fill="#14B8A6">New · Reviews &amp; UGC</text>
+<text y="430" font-family="DejaVu Sans, Arial, sans-serif" font-size="128" font-weight="bold" fill="#FFF8EB"><tspan x="110" dy="0">Review Engine</tspan></text>
+<text x="110" y="658" font-family="DejaVu Sans, Arial, sans-serif" font-size="120" font-weight="bold" fill="#F2B33D">$9</text>
+<text x="110" y="733" font-family="DejaVu Sans, Arial, sans-serif" font-size="40" fill="#C4CDE0">launch price · regular $14 · instant download</text>
+<text x="110" y="1110" font-family="DejaVu Sans, Arial, sans-serif" font-size="40" font-weight="bold" fill="#F2B33D">payhip.com/Cartrounds</text>
+</svg>
