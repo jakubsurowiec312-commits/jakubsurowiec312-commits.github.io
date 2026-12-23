@@ -28,6 +28,13 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .brand-mark{width:40px;height:40px;border-radius:12px;background:linear-gradient(140deg,var(--gold),#d98f16);color:#241703;display:grid;place-items:center;font-family:var(--display);font-weight:700;font-size:22px}
 .brand-text{display:flex;flex-direction:column;line-height:1.15}.brand-text strong{font-size:16px}.brand-text small{font-size:11.5px;color:#aeb9cc}
 .nav-links{display:flex;gap:22px;font-size:14px;font-weight:600}.nav-links a{color:#d7deea;text-decoration:none}.nav-links a:hover{color:var(--gold2)}
+.currency-switch{display:flex;align-items:center;gap:4px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:3px}
+.currency-switch span{font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#aeb9cc;padding:0 5px 0 8px}
+.currency-btn{font:inherit;font-size:12.5px;font-weight:800;color:#d7deea;background:transparent;border:0;border-radius:999px;padding:6px 9px;cursor:pointer}
+.currency-btn:hover{color:var(--gold2)}
+.currency-btn[aria-pressed="true"]{background:var(--gold);color:#241703}
+.currency-note{font-size:13.5px;color:var(--muted);margin:12px 0 0}
+@media(max-width:700px){.currency-switch span{display:none}.currency-btn{padding:6px 7px}.btn-nav{padding:9px 11px}}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 22px;border-radius:12px;font-weight:700;font-size:15.5px;line-height:1.2;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .15s,box-shadow .15s,background .15s;white-space:nowrap}
 .btn:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(11,18,32,.22)}
 .btn-gold{background:linear-gradient(140deg,var(--gold2),var(--gold));color:#241703}
@@ -178,6 +185,12 @@ footer{background:var(--navy);color:#aeb9cc;padding:52px 0 40px;font-size:14px}
       <a href="#how">How it works</a>
       <a href="#faq">FAQ</a>
     </nav>
+    <div class="currency-switch" role="group" aria-label="Display currency">
+      <span aria-hidden="true">Currency</span>
+      <button type="button" class="currency-btn" data-currency="PLN" aria-pressed="false">PLN</button>
+      <button type="button" class="currency-btn" data-currency="EUR" aria-pressed="false">EUR</button>
+      <button type="button" class="currency-btn" data-currency="USD" aria-pressed="true">USD</button>
+    </div>
     <a class="btn btn-nav" href="https://payhip.com/Cartrounds">Visit the shop</a>
   </div>
 </header>
@@ -240,6 +253,7 @@ footer{background:var(--navy);color:#aeb9cc;padding:52px 0 40px;font-size:14px}
         <span class="kicker">The shop</span>
         <h2>Twenty-five packs. One-time price. Keep forever.</h2>
         <p class="section-lead">Every pack is a digital download you get the moment payment is confirmed. No accounts to maintain, no renewals. Filter by what you need most right now.</p>
+        <p class="currency-note" id="currency-note">Prices are shown in USD. Checkout on Payhip and Gumroad is charged in USD.</p>
       </div>
 
       <!-- Featured product -->
@@ -631,7 +645,7 @@ footer{background:var(--navy);color:#aeb9cc;padding:52px 0 40px;font-size:14px}
           </div>
         </article>
       </div>
-      <p class="also">Prices in USD. Prefer one place for everything? <a href="https://payhip.com/Cartrounds">Browse the full store on Payhip</a>.</p>
+      <p class="also"><span id="currency-checkout-note">Prices are shown in USD. Checkout on Payhip and Gumroad is charged in USD.</span> Prefer one place for everything? <a href="https://payhip.com/Cartrounds">Browse the full store on Payhip</a>.</p>
     </div>
   </section>
 
@@ -786,6 +800,176 @@ footer{background:var(--navy);color:#aeb9cc;padding:52px 0 40px;font-size:14px}
       count.textContent = 'Showing ' + shown + ' of ' + cards.length + ' packs';
     });
   });
+})();
+</script>
+<script>
+(function(){
+  'use strict';
+
+  /* Indicative conversion rates from the USD base prices in the HTML.
+     Converted amounts are marked with \u2248 and described as approximate;
+     Payhip/Gumroad checkout is always charged in USD. */
+  var RATES = { USD: 1, PLN: 4.00, EUR: 0.92 };
+  var LOCALES = { USD: 'en-US', PLN: 'pl-PL', EUR: 'nl-NL' };
+  var STORAGE_KEY = 'cartrounds-currency';
+  var EURO_COUNTRIES = {
+    AT:1, BE:1, HR:1, CY:1, EE:1, FI:1, FR:1, DE:1, GR:1, IE:1,
+    IT:1, LV:1, LT:1, LU:1, MT:1, NL:1, PT:1, SK:1, SI:1, ES:1
+  };
+  var EURO_TIMEZONES = {
+    'Europe/Amsterdam':1, 'Europe/Athens':1, 'Europe/Berlin':1,
+    'Europe/Bratislava':1, 'Europe/Brussels':1, 'Europe/Dublin':1,
+    'Europe/Helsinki':1, 'Europe/Lisbon':1, 'Europe/Ljubljana':1,
+    'Europe/Luxembourg':1, 'Europe/Madrid':1, 'Europe/Malta':1,
+    'Europe/Paris':1, 'Europe/Riga':1, 'Europe/Rome':1,
+    'Europe/Tallinn':1, 'Europe/Vienna':1, 'Europe/Vilnius':1,
+    'Europe/Zagreb':1, 'Asia/Nicosia':1, 'Atlantic/Madeira':1,
+    'Atlantic/Azores':1, 'Atlantic/Canary':1
+  };
+  var EURO_LANGUAGES = {
+    de:1, nl:1, fr:1, es:1, it:1, pt:1, fi:1, et:1, lv:1, lt:1,
+    sk:1, sl:1, hr:1, el:1, ga:1, mt:1
+  };
+
+  var buttons = document.querySelectorAll('.currency-btn');
+  var note = document.getElementById('currency-note');
+  var checkoutNote = document.getElementById('currency-checkout-note');
+  var manualChoice = false;
+
+  function isCurrency(value){
+    return value === 'PLN' || value === 'EUR' || value === 'USD';
+  }
+
+  function storedCurrency(){
+    try {
+      var value = window.localStorage.getItem(STORAGE_KEY);
+      return isCurrency(value) ? value : null;
+    } catch (e) {
+      return null;
+    }
+  }
+
+  function saveCurrency(currency){
+    try { window.localStorage.setItem(STORAGE_KEY, currency); } catch (e) {}
+  }
+
+  function currencyForCountry(code){
+    if (!code) return null;
+    code = String(code).toUpperCase();
+    if (code === 'PL') return 'PLN';
+    if (EURO_COUNTRIES[code]) return 'EUR';
+    return 'USD';
+  }
+
+  function detectFromIntl(){
+    var timeZone = '';
+    try {
+      timeZone = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
+    } catch (e) {}
+    if (timeZone === 'Europe/Warsaw') return 'PLN';
+    if (EURO_TIMEZONES[timeZone]) return 'EUR';
+    if (timeZone.indexOf('America/') === 0) return 'USD';
+
+    var languages = (navigator.languages && navigator.languages.length)
+      ? navigator.languages
+      : [navigator.language || ''];
+    for (var i = 0; i < languages.length; i++) {
+      var parts = String(languages[i]).replace('_', '-').split('-');
+      var language = (parts[0] || '').toLowerCase();
+      var region = (parts[1] || '').toUpperCase();
+      if (region) {
+        var byRegion = currencyForCountry(region);
+        if (byRegion) return byRegion;
+      }
+      if (language === 'pl') return 'PLN';
+      if (EURO_LANGUAGES[language]) return 'EUR';
+    }
+    return null;
+  }
+
+  /* Remember every text node containing a USD amount, with its original
+     wording, so switching back to USD restores the HTML exactly. */
+  var priceNodes = [];
+  var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
+    acceptNode: function(node){
+      var parent = node.parentNode;
+      if (!parent || /^(SCRIPT|STYLE|TEXTAREA|SELECT)$/.test(parent.nodeName)) {
+        return NodeFilter.FILTER_REJECT;
+      }
+      return /\$\d/.test(node.nodeValue)
+        ? NodeFilter.FILTER_ACCEPT
+        : NodeFilter.FILTER_REJECT;
+    }
+  });
+  while (walker.nextNode()) {
+    priceNodes.push({ node: walker.currentNode, original: walker.currentNode.nodeValue });
+  }
+
+  function formatConverted(usd, currency){
+    var formatted = new Intl.NumberFormat(LOCALES[currency], {
+      style: 'currency',
+      currency: currency,
+      minimumFractionDigits: 2,
+      maximumFractionDigits: 2
+    }).format(usd * RATES[currency]);
+    return '\u2248 ' + formatted;
+  }
+
+  function render(currency){
+    priceNodes.forEach(function(item){
+      item.node.nodeValue = currency === 'USD'
+        ? item.original
+        : item.original.replace(/\$(\d+(?:\.\d{1,2})?)/g, function(match, amount){
+            return formatConverted(parseFloat(amount), currency);
+          });
+    });
+    buttons.forEach(function(button){
+      button.setAttribute(
+        'aria-pressed',
+        button.getAttribute('data-currency') === currency ? 'true' : 'false'
+      );
+    });
+    var message = currency === 'USD'
+      ? 'Prices are shown in USD. Checkout on Payhip and Gumroad is charged in USD.'
+      : 'Prices in ' + currency + ' are approximate conversions (\u2248, approx.) at an indicative rate of 1 USD = ' +
+        RATES[currency].toFixed(2) + ' ' + currency +
+        '. Checkout on Payhip and Gumroad is charged in USD.';
+    if (note) note.textContent = message;
+    if (checkoutNote) checkoutNote.textContent = message;
+  }
+
+  buttons.forEach(function(button){
+    button.addEventListener('click', function(){
+      var currency = button.getAttribute('data-currency');
+      if (!isCurrency(currency)) return;
+      manualChoice = true;
+      saveCurrency(currency);
+      render(currency);
+    });
+  });
+
+  var saved = storedCurrency();
+  var detected = saved || detectFromIntl();
+  render(detected || 'USD');
+
+  /* Optional free geolocation (no API key), only when Intl signals were
+     inconclusive and the visitor has not chosen a currency. Any failure
+     simply keeps the USD fallback. */
+  if (!saved && !detected && window.fetch) {
+    var controller = window.AbortController ? new AbortController() : null;
+    var timer = controller
+      ? window.setTimeout(function(){ controller.abort(); }, 2500)
+      : null;
+    fetch('https://ipapi.co/country_code/', controller ? { signal: controller.signal } : {})
+      .then(function(response){ return response.ok ? response.text() : ''; })
+      .then(function(countryCode){
+        if (timer) window.clearTimeout(timer);
+        if (manualChoice) return;
+        var currency = currencyForCountry(String(countryCode || '').trim());
+        if (currency) render(currency);
+      })
+      .catch(function(){ if (timer) window.clearTimeout(timer); });
+  }
 })();
 </script>
 </body>
